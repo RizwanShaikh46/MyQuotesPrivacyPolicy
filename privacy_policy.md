@@ -10,7 +10,6 @@ Account Information: When you sign in using Google, we collect your name and ema
 
 *   **User-Added Quotes:** Any quotes, authors, and timestamps you add in the "My Quotes" section are stored locally on your device in the app's private storage. This data is not accessible to us or any third party.
 *   **Favorites:** The list of quotes you mark as "Favorites" is stored locally on your device.
-*   **No Personal Information:** We do not collect any personally identifiable information, such as your name, email address, location, or device ID. We do not have user accounts.
 
 ## 2. How We Use Your Information
 

@@ -28,7 +28,7 @@ All data you generate (your quotes and favorites) is stored exclusively in your 
 The app does not integrate with third-party services for advertising or analytics. However, like all apps on the Google Play Store, its usage statistics and crash reports may be automatically collected by Google Play Services. For more information, please review Google's Privacy Policy.
 
 ## 5. Third-Party Services
-We use **Firebase (by Google)** to manage user authentication. When you sign in using **Google or Apple Sign-in**, we collect your name and email address to manage your account and sync your saved quotes across devices. This data is handled securely and is not shared with third parties for marketing purposes.
+We use **Firebase (by Google)** to manage user authentication. When you sign in using **Google**, we collect your name and email address to manage your account and sync your saved quotes across devices. This data is handled securely and is not shared with third parties for marketing purposes.
 
 ## 6. Data Deletion
 We give you full control over your data. You can delete your account and all associated personal information (including name, email, and saved quotes) at any time:

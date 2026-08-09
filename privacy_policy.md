@@ -1,6 +1,6 @@
 # Privacy Policy for My Quotes
 
-**Last updated:** [6/12/2025]
+**Last updated:** [09/08/2026]
 
 This Privacy Policy describes how My Quotes collects, uses, and handles your information.
 

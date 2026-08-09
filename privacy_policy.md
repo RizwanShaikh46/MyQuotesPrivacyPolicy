@@ -6,7 +6,7 @@ This Privacy Policy describes how My Quotes collects, uses, and handles your inf
 
 ## 1. Information We Collect
 
-My Quotes is designed to be your personal space. We collect very limited information, and no data is ever transmitted off your device by the app itself.
+Account Information: When you sign in using Google, we collect your name and email address to create your account and sync your data. User-Added Content: Any quotes or favorites you add are stored in your account so you can access them across devices.
 
 *   **User-Added Quotes:** Any quotes, authors, and timestamps you add in the "My Quotes" section are stored locally on your device in the app's private storage. This data is not accessible to us or any third party.
 *   **Favorites:** The list of quotes you mark as "Favorites" is stored locally on your device.
@@ -21,7 +21,7 @@ The information collected is used solely to provide the app's core functionality
 
 ## 3. Data Storage and Security
 
-All data you generate (your quotes and favorites) is stored exclusively in your device's private storage using Android's `SharedPreferences`. This data is not sent to any server and is deleted if you uninstall the app.
+Your local data is stored in private storage. Your account data (email, name, and synced quotes) is stored securely using Google Firebase. This data is encrypted in transit and at rest.
 
 ## 4. Third-Party Services
 We use **Firebase (by Google)** to manage user authentication. When you sign in using **Google**, we collect your name and email address to manage your account and sync your saved quotes across devices. This data is handled securely and is not shared with third parties for marketing purposes.

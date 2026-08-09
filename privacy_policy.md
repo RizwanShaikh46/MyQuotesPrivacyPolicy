@@ -27,14 +27,23 @@ All data you generate (your quotes and favorites) is stored exclusively in your 
 
 The app does not integrate with third-party services for advertising or analytics. However, like all apps on the Google Play Store, its usage statistics and crash reports may be automatically collected by Google Play Services. For more information, please review Google's Privacy Policy.
 
-## 5. Children's Privacy
+## 5. Third-Party Services
+We use **Firebase (by Google)** to manage user authentication. When you sign in using **Google or Apple Sign-in**, we collect your name and email address to manage your account and sync your saved quotes across devices. This data is handled securely and is not shared with third parties for marketing purposes.
+
+## 6. Data Deletion
+We give you full control over your data. You can delete your account and all associated personal information (including name, email, and saved quotes) at any time:
+*   **In-App:** Go to the Navigation Drawer and select **Delete Account**.
+*   **Web Request:** You can also request deletion by filling out our [Data Deletion Request Form](https://docs.google.com/forms/d/e/1FAIpQLScYcC2Z-IBEGWM7gy2fs9FbfZA_QFXk7NwIB3juYTqvGhDpZw/viewform?usp=header).
+
+All data will be permanently removed from our servers within 7 days of the request.
+## 7. Children's Privacy
 
 This app is not intended for use by anyone under the age of 13. We do not knowingly collect any information from children.
 
-## 6. Changes to This Privacy Policy
+## 8. Changes to This Privacy Policy
 
 We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. You are advised to review this Privacy Policy periodically for any changes.
 
-## 7. Contact Us
+## 9. Contact Us
 
 If you have any questions about this Privacy Policy, you can contact us at: [iamrizwansk@gmail.com]
